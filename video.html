@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tonton Anime | AnimeStream</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">AnimeStream</div>
+    <!-- <ul class="nav-links">
+      <li><a href="home.html">Beranda</a></li>
+      <li><a href="#">Populer</a></li>
+      <li><a href="#">Genre</a></li>
+      <li><a href="#">Tentang</a></li>
+    </ul> -->
+    <button id="logoutBtn">Logout</button>
+  </nav>
+
+  <main class="video-player-container">
+    <div class="video-container">
+    <div class="video-section">
+      <video id="animeVideo" controls="auto"></video>
+      <h2 id="animeTitle"></h2>
+      <p id="animeDesc"></p>
+
+      <div class="thumbnail-upload">
+        <label for="thumbnailInput">Ubah Thumbnail:</label>
+        <input type="file" id="thumbnailInput" accept="thumbnail/Naruto.jpeg">
+      </div>
+    </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 AnimeStream | Semua Hak Cipta Dilindungi</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Ambil parameter dari URL
+    const params = new URLSearchParams(window.location.search);
+    const title = params.get("title");
+    const videoSrc = params.get("src");
+    const desc = params.get("desc");
+    const thumb = params.get("thumb");
+
+    const video = document.getElementById("animeVideo");
+    const titleEl = document.getElementById("animeTitle");
+    const descEl = document.getElementById("animeDesc");
+
+    video.src = videoSrc;
+    video.poster = thumb;
+    titleEl.textContent = title;
+    descEl.textContent = desc;
+
+    // Ganti thumbnail
+    document.getElementById("thumbnailInput").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function(event) {
+          video.poster = event.target.result;
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+  </script>
+</body>
+</html>

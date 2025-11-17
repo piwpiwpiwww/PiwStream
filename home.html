@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnimeStream - Beranda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">AnimeStream</div>
+    <div class="nav-center">
+      <input type="text" id="searchInput" placeholder="Cari anime...">
+        <select id="genreFilter">
+            <option value="all">Semua Genre</option>
+            <option value="action">Action</option>
+            <option value="fantasy">Adventure</option>
+            <option value="adventure">Fantasy</option>
+            <option value="comedy">Comedy</option>
+            <option value="drama">Drama</option>
+            <option value="sports">Sports</option>
+            <option value="horror">Horror</option>
+        </select>
+    </div>
+    <button id="logoutBtn">Logout</button>
+    <!-- <label class="toggle text-base-content">
+  <input type="checkbox" value="synthwave" class="theme-controller" />
+
+  <svg aria-label="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor">
+      <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path>
+      <path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path>
+      <path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path>
+      <path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path>
+      <path d="m19.07 4.93-1.41 1.41"></path></g></svg>
+
+  <svg aria-label="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></g></svg>
+
+</label> -->
+  </nav>
+
+    <!-- 🔥 Slider Anime Populer -->
+<section class="popular-slider">
+  <h2>Anime Populer</h2>
+  <div class="slider-container">
+    <button class="slider-btn prev">&#10094;</button>
+
+    <div class="slider-wrapper">
+      <div class="slide">
+        <img src="thumbnails/spy bg.jpeg" alt="Spy x Family">
+        <div class="slide-info">
+          <h3>Spy x Family</h3>
+          <p>Petualangan Tanjiro melawan iblis demi adiknya.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="thumbnails/aot bg.jpeg" alt="Attack on Titan">
+        <div class="slide-info">
+          <h3>Attack on Titan</h3>
+          <p>Manusia bertahan hidup melawan raksasa pemakan manusia.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="thumbnails/darling bg.jpeg" alt="Darling In The Franxx">
+        <div class="slide-info">
+          <h3>Darling In the Franxx</h3>
+          <p>Yuji Itadori melawan roh jahat bersama penyihir jujutsu.</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="slider-btn next">&#10095;</button>
+  </div>
+</section>
+
+  <main>
+    <section id="animeGrid" class="anime-grid"></section>
+  </main>
+
+  <footer>
+    <p>© 2025 AnimeStream | Semua Hak Cipta Dilindungi</p>
+  </footer>
+
+  <script src="video-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
